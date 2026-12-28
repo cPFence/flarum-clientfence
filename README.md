@@ -11,7 +11,7 @@ This is the forum's side. It needs a ClientFence installation with ClientFence P
 
 ## Requirements
 
-- Flarum 2.1 or newer, PHP 8.3 or newer, HTTPS
+- Flarum 2.1 or newer on PHP 8.3, 8.4 or 8.5, HTTPS (FoF OAuth cannot be installed on PHP 8.6 yet)
 - ClientFence 1.0.72-beta.5 or newer with [ClientFence Pro](https://clientfence.com/pro/flarum-forum/)
 
 ## Install
